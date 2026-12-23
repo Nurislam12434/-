@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "teplo-resurs",
+      "runtimeExecutable": "C:\\Users\\ASUS\\AppData\\Local\\Microsoft\\WindowsApps\\python3.exe",
+      "runtimeArgs": ["C:\\Users\\ASUS\\.claude\\teplo-resurs\\server.py"],
+      "autoPort": true
+    }
+  ]
+}
